@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo!</title>
+    <link rel="stylesheet" href="temperatura.css">
+</head>
+
+<body>
+    <div class="caixa-maior">
+        <input class="input-cidade" placeholder="Digite o nome da Cidade">
+
+        <button class="btn-icon" onclick="cliqueNoBotao()">
+            <img class="img-busca" alt="busca" src="https://www.svgrepo.com/show/488200/find.svg">
+        </button>
+
+        <div class="caixa-media">
+            <h2 class="cidade">Tempo em São Paulo</h2>
+            <p class="temp">21°C</p>
+
+            <div class="caixa-menor">
+                <img class="img-previsao" alt="icone-info-tempo">
+                <p class="texto-previsao">Nublado</p>
+            </div>
+
+            <p class="umidade">Umidade: 70%</p>
+        </div>
+    </div>
+
+    <div class="botao">
+        <center>
+            <a href="home.html">
+                <button>Voltar</button>
+            </a>
+        </center>
+    </div>
+
+    <script src="temperatura.js"></script>
+</body>
+</html>

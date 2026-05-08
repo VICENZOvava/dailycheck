@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Check</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Daily Check</h1>
+
+  <button onclick="abrirModal()">
+    + Nova Tarefa
+  </button>
+</header>
+
+<main id="lista"></main>
+
+
+<div id="modal" class="modal oculto">
+  <div class="janela">
+
+    <h2>Nova Tarefa</h2>
+
+    <form id="form">
+
+      <input type="text" id="nome" placeholder="Nome" required>
+      <input type="text" id="descricao" placeholder="Descrição" required>
+
+      <input type="text" id="Inicio" placeholder="Data Inicio" required>
+
+      <input type="text" id="Fim" placeholder="Data fim" required>
+
+      <br><br>
+
+      <button type="button" onclick="fecharModal()">Cancelar</button>
+      <button type="submit">Salvar</button>
+
+    </form>
+  </div>
+</div>
+
+
+<div id="detalhes" class="modal oculto">
+  <div class="janela">
+
+    <h2 id="titulo"></h2>
+
+    <input type="text" id="nomeEdit">
+    <input type="text" id="descricaoEdit">
+    <input type="text" id="inicioEdit">
+    <input type="text" id="fimEdit">
+
+    <br><br>
+
+    <button onclick="salvarEdicao()">Salvar</button>
+    <button onclick="excluir()">Excluir</button>
+    <button onclick="fecharDetalhes()">Fechar</button>
+
+  </div>
+</div>
+
+<center><a href="temperatura.html">
+  <button>Ver temperatura</button>
+</a></center>
+
+<script src="home.js"></script>
+
+</body>
+</html>
